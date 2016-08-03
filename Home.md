@@ -20,7 +20,7 @@ There are three module
 The structure goes like this
 
 - util (Folder)
- - AppManager
+ - [AppManager](https://github.com/Benny-Kok/OpenLauncher/wiki/AppManager)
  - DragAction
  - LauncherSettings
  - Tools
