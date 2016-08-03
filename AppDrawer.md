@@ -1,0 +1,1 @@
+The app drawer view here, i don't know if I am doing right way, I create a new vertical RecyclerView for each page and put them in the SmoothViewPager.
