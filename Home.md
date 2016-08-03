@@ -17,7 +17,20 @@ There are three module
 
 ###app
 
-Comming...
+The structure goes like this
+
+- util (Folder)
+ - AppManager
+ - DragAction
+ - LauncherSettings
+ - Tools
+- widget (Folder)
+ - AppDrawer
+ - CellContainer
+ - Desktop
+ - Dock
+- Home
+
 
 ###smoothviewpager
 
