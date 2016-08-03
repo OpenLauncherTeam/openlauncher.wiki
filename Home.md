@@ -1,0 +1,28 @@
+# OpenLauncher
+
+
+***
+
+
+###Intro
+
+There are three module
+
+- app - The launcher code
+
+- smoothviewpager - A modified version of original ViewPager
+
+- viewpagerindicator - A modified version of original [ViewPagerIndicator](https://github.com/JakeWharton/ViewPagerIndicator)
+
+
+###app
+
+Comming...
+
+###smoothviewpager
+
+A modified version of original ViewPager in order to achieve the smooth scrolling of the ViewPager. Even if the user has scrolled a lot in the vertical axis, scrolling is still enable.
+
+###viewpagerindicator
+
+A modified version of original [ViewPagerIndicator](https://github.com/JakeWharton/ViewPagerIndicator), because it only works with the default ViewPager, so I had to change the ViewPager usage to SmoothViewPager.
