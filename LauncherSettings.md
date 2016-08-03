@@ -1,0 +1,1 @@
+This is a class for saving and reading the settings from the device in JSON format using GSON, so it is possible to backup the launcher settings to a file.
