@@ -1,0 +1,1 @@
+This class hold the pages(CellContainer) inside a SmoothViewPager and manage the add and remove of any app shortcut.
