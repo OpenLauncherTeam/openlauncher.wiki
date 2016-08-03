@@ -26,7 +26,7 @@ The structure goes like this
  - Tools
 - widget (Folder)
  - [AppDrawer](https://github.com/Benny-Kok/OpenLauncher/wiki/AppDrawer)
- - CellContainer
+ - [CellContainer](https://github.com/Benny-Kok/OpenLauncher/wiki/CellContainer)
  - Desktop
  - Dock
 - Home
