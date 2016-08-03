@@ -22,7 +22,7 @@ The structure goes like this
 - util (Folder)
  - [AppManager](https://github.com/Benny-Kok/OpenLauncher/wiki/AppManager)
  - DragAction
- - LauncherSettings
+ - [LauncherSettings](https://github.com/Benny-Kok/OpenLauncher/wiki/LauncherSettings)
  - Tools
 - widget (Folder)
  - AppDrawer
