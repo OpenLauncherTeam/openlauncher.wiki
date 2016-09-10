@@ -30,7 +30,7 @@ The structure goes like this
  - Tools
  - WidgetHost
 - widget (Folder)
- - [AppDrawer](https://github.com/Benny-Kok/OpenLauncher/wiki/AppDrawer)
+ - AppDrawer
  - [CellContainer](https://github.com/Benny-Kok/OpenLauncher/wiki/CellContainer)
  - [Desktop](https://github.com/Benny-Kok/OpenLauncher/wiki/Desktop)
  - Dock
