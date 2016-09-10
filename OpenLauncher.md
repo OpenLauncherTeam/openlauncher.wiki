@@ -1,8 +1,3 @@
-# OpenLauncher
-
-
-***
-
 ###Intro
 
 There are three module
