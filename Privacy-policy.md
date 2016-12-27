@@ -1,5 +1,7 @@
 This application OpenLauncher use the following permission
 
+_p.s. No personal info will be collected, so don't worry._
+
 `android.permission.CALL_PHONE`
 
 This is required to enable the quick call features of the application
