@@ -31,3 +31,5 @@
 * com.github.medyo:fancybuttons:1.8.2
 
 * com.amulyakhare:com.amulyakhare.textdrawable:1.0.1
+
+* com.github.daniel-stoneuk:material-about-library:1.4.2
