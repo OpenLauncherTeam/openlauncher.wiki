@@ -1,0 +1,25 @@
+### activity
+ - Home
+ - MinBarEditActivity
+ - SettingsActivity
+### util
+ - [AppManager](https://github.com/Benny-Kok/OpenLauncher/wiki/AppManager)
+ - AppUpdateReceiver
+ - DragAction
+ - DragNavigationControl
+ - GoodDragShadowBuilder
+ - GroupIconDrawable
+ - IconListAdapter
+ - LauncherAction
+ - [LauncherSettings](https://github.com/Benny-Kok/OpenLauncher/wiki/LauncherSettings)
+ - Tools
+ - WidgetHost
+### widget
+ - AppDrawer
+ - [CellContainer](https://github.com/Benny-Kok/OpenLauncher/wiki/CellContainer)
+ - [Desktop](https://github.com/Benny-Kok/OpenLauncher/wiki/Desktop)
+ - Dock
+ - DragOptionView
+ - GroupPopupView
+ - PageIndicator
+ - WidgetView
