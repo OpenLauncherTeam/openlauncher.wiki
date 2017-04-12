@@ -28,5 +28,6 @@
 
 ## other
 
+ - [Database Helper](https://github.com/BennyKok/OpenLauncher/wiki/Database-Helper)
  - [Open Source Libraries](https://github.com/BennyKok/OpenLauncher/wiki/Open-Source-Libraries)
  - [Privacy Policy](https://github.com/BennyKok/OpenLauncher/wiki/Privacy-Policy)
