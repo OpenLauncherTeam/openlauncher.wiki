@@ -28,4 +28,5 @@
 
 ## other
 
- - [LauncherSettings](https://github.com/BennyKok/OpenLauncher/wiki/Open-Source-Libraries)
+ - [Open Source Libraries](https://github.com/BennyKok/OpenLauncher/wiki/Open-Source-Libraries)
+ - [Privacy Policy](https://github.com/BennyKok/OpenLauncher/wiki/Privacy-Policy)
