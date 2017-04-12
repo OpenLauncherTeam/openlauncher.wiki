@@ -27,3 +27,5 @@
  - WidgetView
 
 ## other
+
+ - [LauncherSettings](https://github.com/BennyKok/OpenLauncher/wiki/Open-Source-Libraries)
