@@ -1,4 +1,4 @@
-### OpenLauncher contains the usage of the following library:
+### OpenLauncher uses the following libraries:
 
 * com.mikepenz:fastadapter:1.8.2@aar
 
