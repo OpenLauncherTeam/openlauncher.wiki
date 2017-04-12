@@ -1,6 +1,4 @@
-# Introduction
-
-There are three modules.
+This app uses three modules for most of the work.
 
 - launcher - launcher code
 
