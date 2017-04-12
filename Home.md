@@ -1,23 +1,23 @@
 # Intro
 
-There are three module
+There are three modules.
 
 - launcher - The launcher code
 
-- materialpreffragment - simple lib for custom settings page
+- materialpreffragment - simple library for custom settings pages
 
-- smoothviewpager - A modified version of original ViewPager
+- smoothviewpager - modified version of original ViewPager
 
 
 # launcher
 
 The structure goes like this
 
-- activity
+### activity
  - Home
  - MinBarEditActivity
  - SettingsActivity
-- util (Folder)
+### util
  - [AppManager](https://github.com/Benny-Kok/OpenLauncher/wiki/AppManager)
  - AppUpdateReceiver
  - DragAction
@@ -29,7 +29,7 @@ The structure goes like this
  - [LauncherSettings](https://github.com/Benny-Kok/OpenLauncher/wiki/LauncherSettings)
  - Tools
  - WidgetHost
-- widget (Folder)
+### widget
  - AppDrawer
  - [CellContainer](https://github.com/Benny-Kok/OpenLauncher/wiki/CellContainer)
  - [Desktop](https://github.com/Benny-Kok/OpenLauncher/wiki/Desktop)
@@ -41,8 +41,8 @@ The structure goes like this
 
 # materialpreffragment 
 
-A simple lib extracted from one of my old project, to enable a custom and easy to use settings fragment.
+A simple library extracted from one of my old projects to enable a custom settings fragment.
 
 # smoothviewpager
 
-A modified version of original ViewPager in order to achieve the smooth scrolling of the ViewPager. Even if the user has scrolled a lot in the vertical axis, scrolling is still enable.
+A modified version of the original ViewPager with the purpose of achieving similar smooth scrolling to the ViewPager. Even if the user has scrolled very far on the vertical axis scrolling is still enabled.
