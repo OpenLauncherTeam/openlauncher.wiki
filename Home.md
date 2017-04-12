@@ -9,9 +9,9 @@ There are three modules.
 - smoothviewpager - modified version of original ViewPager
 
 
-# launcher
+## launcher
 
-The structure goes like this
+The structure of the launcher is shown below.
 
 ### activity
  - Home
@@ -39,10 +39,10 @@ The structure goes like this
  - PageIndicator
  - WidgetView
 
-# materialpreffragment 
+## materialpreffragment 
 
 A simple library extracted from one of my old projects to enable a custom settings fragment.
 
-# smoothviewpager
+## smoothviewpager
 
 A modified version of the original ViewPager with the purpose of achieving similar smooth scrolling to the ViewPager. Even if the user has scrolled very far on the vertical axis scrolling is still enabled.
