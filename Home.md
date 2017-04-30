@@ -4,9 +4,6 @@ This app uses three modules for most of the work.
 
 - materialpreffragment - simple library for custom settings pages
 
-- smoothviewpager - modified version of original ViewPager
-
-
 ## launcher
 
 The structure of the launcher is shown in the sidebar, all of the classes will be documented over time.
