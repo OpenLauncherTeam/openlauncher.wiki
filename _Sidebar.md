@@ -3,7 +3,7 @@
 ### activity
 
  - [HomeActivity](https://github.com/Benny-Kok/OpenLauncher/wiki/HomeActivity)
- - MinBarEditActivity
+ - MinibarEditActivity
  - SettingsActivity
 
 ### util (generic utils)
