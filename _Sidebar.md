@@ -11,7 +11,7 @@
  - [AppManager](https://github.com/Benny-Kok/OpenLauncher/wiki/AppManager)
  - AppSettings
  - AppUpdateReceiver
- - [Database Helper](https://github.com/BennyKok/OpenLauncher/wiki/DatabaseHelper)
+ - [DatabaseHelper](https://github.com/BennyKok/OpenLauncher/wiki/DatabaseHelper)
  - DragAction
  - LauncherAction
  - Tool
