@@ -26,7 +26,7 @@
  - ItemViewFactory
  - WidgetHost
 
-### widget (views used throughout the app)
+### widget (misc views)
 
  - AppDrawerController
  - AppDrawerPaged
