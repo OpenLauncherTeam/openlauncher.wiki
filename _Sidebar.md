@@ -9,7 +9,7 @@
 ### util (generic utils)
 
  - [AppManager](https://github.com/Benny-Kok/OpenLauncher/wiki/AppManager)
- - [AppSettings](https://github.com/Benny-Kok/OpenLauncher/wiki/AppSettings)
+ - AppSettings
  - AppUpdateReceiver
  - [Database Helper](https://github.com/BennyKok/OpenLauncher/wiki/DatabaseHelper)
  - DragAction
