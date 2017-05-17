@@ -23,7 +23,7 @@
  - GroupIconDrawable
  - IconLabelItem
  - IconListAdapter
- - ItemViewFactory
+ - [ItemViewFactory](https://github.com/Benny-Kok/OpenLauncher/wiki/ItemViewFactory)
  - WidgetHost
 
 ### widget (misc views)
