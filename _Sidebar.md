@@ -7,7 +7,7 @@
 ### util
  - [AppManager](https://github.com/Benny-Kok/OpenLauncher/wiki/AppManager)
  - AppUpdateReceiver
- - [Database Helper](https://github.com/BennyKok/OpenLauncher/wiki/Database-Helper)
+ - [Database Helper](https://github.com/BennyKok/OpenLauncher/wiki/DatabaseHelper)
  - DragAction
  - DragNavigationControl
  - GoodDragShadowBuilder
