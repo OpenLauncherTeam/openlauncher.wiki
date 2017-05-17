@@ -34,7 +34,7 @@
  - AppItemView
  - [CellContainer](https://github.com/Benny-Kok/OpenLauncher/wiki/CellContainer)
  - [Desktop](https://github.com/Benny-Kok/OpenLauncher/wiki/Desktop)
- - [Dock](https://github.com/Benny-Kok/OpenLauncher/wiki/Dock)
+ - Dock
  - DragOptionView
  - GroupPopupView
  - PageIndicator
