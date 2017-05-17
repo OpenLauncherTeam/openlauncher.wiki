@@ -1,7 +1,7 @@
 ## launcher
 
 ### activity
- - Home
+ - [Home](https://github.com/Benny-Kok/OpenLauncher/wiki/CellContainer)
  - MinBarEditActivity
  - SettingsActivity
 ### util
