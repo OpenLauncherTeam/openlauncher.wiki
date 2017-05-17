@@ -1,0 +1,1 @@
+This class returns item views for any desktop item type. There are many methods to modify the properties of these views based on user preferences such as label visibility and color or click actions.
