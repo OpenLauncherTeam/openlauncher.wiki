@@ -1,1 +1,1 @@
-This class hold the pages (CellContainer) inside a SmoothViewPager and manage the add and remove of any app shortcut.
+This class holds the [pages](https://github.com/OpenLauncherTeam/openlauncher/wiki/CellContainer) inside a SmoothViewPager and manages apps and other items for the desktop view.
