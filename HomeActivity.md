@@ -1,0 +1,1 @@
+This class contains all of the views for the home screen and also a few miscellaneous methods and interfaces.
