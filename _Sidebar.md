@@ -2,7 +2,7 @@
 
 ### activity
 
- - [Home](https://github.com/Benny-Kok/OpenLauncher/wiki)
+ - [HomeActivity](https://github.com/Benny-Kok/OpenLauncher/wiki/HomeActivity)
  - MinBarEditActivity
  - SettingsActivity
 
