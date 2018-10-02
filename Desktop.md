@@ -1,1 +1,0 @@
-This class holds the [pages](https://github.com/OpenLauncherTeam/openlauncher/wiki/CellContainer) inside a SmoothViewPager and manages apps and other items for the desktop view.
